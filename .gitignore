@@ -1,0 +1,8 @@
+node_modules/
+.env
+*.zip
+
+# 演示用图片与视频体积较大，不纳入源码仓库；本地保留即可，或改用 Git LFS 管理
+public/assets/*.mp4
+public/assets/*.webp
+public/assets/*.jpg

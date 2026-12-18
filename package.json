@@ -1,0 +1,16 @@
+{
+  "name": "fireworks-demo-fullstack",
+  "version": "1.0.0",
+  "description": "中国红烟花电商演示 Demo（前端 + Node 后端 + PostgreSQL + Nginx 反代）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}
